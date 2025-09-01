@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shelter Quest (Starter)</title>
+  <link href="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🛡️ Shelter Quest (Starter)</h1>
+    <div id="hud">
+      <span>⭐ Points: <strong id="points">0</strong></span>
+      <span>📅 Streak: <strong id="streak">0</strong></span>
+      <button id="resetBtn" title="Reset local progress">Reset</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="map"></div>
+
+    <div id="panel">
+      <h2>Nearby mission</h2>
+      <div id="missionBox">
+        <p>Walk to a shelter (within 50 m) to unlock a quiz and earn points.</p>
+      </div>
+      <button id="quizBtn" disabled>Start quiz</button>
+    </div>
+  </main>
+
+  <!-- Simple quiz modal -->
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <h3 id="qTitle">Quiz</h3>
+      <p id="qText"></p>
+      <div id="answers"></div>
+      <button id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    <small>Map data © OpenStreetMap contributors, © Mapbox | This is a hackathon starter kit.</small>
+  </footer>
+
+  <script src="https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
